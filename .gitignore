@@ -1,2 +1,2 @@
 node_modules/
-src/output.css
+# src/output.css run npm run build before committing, potentially take out if we ever add CD
